@@ -66,37 +66,12 @@ function updatePrice(t) {
 }
 let sequence=0
 async function change(n,t=type,dir=1){
- const id=++sequence
- const image=photo(n,t)
- if(!image.complete && stage.childElementCount){
-  try{await image.decode()}catch{return}
- }
- if(id!==sequence)return
  const old=stage.lastElementChild,slide=i!==n
  if(old&&!slide&&type===t)return
  if(type!==t||!old)moveLens(t,!old)
  i=n;type=t
- const pic=document.createElement('div')
- pic.className='scoop '+t
- pic.append(image.cloneNode())
- stage.append(pic)
  document.body.style.setProperty('--wash',washes[n])
  Array.from($('#palette').children).forEach((el,j)=>el.setAttribute('aria-pressed',j===n))
- if(old){
-  while(stage.childElementCount>2)stage.firstChild.remove()
-  const {transform,opacity}=getComputedStyle(old)
-  old.getAnimations().forEach(a=>a.cancel())
-  old.style.transform=''
-  const motion=x=>'translate3d('+x*dir+'%,0,0)'
-  if(slide){
-   const timing={duration:reduced.matches?0:690,easing:'cubic-bezier(.53,.015,.18,1)'}
-   old.animate([{transform,opacity},{transform:motion(-122),opacity:0}],timing).onfinish=()=>old.remove()
-   pic.animate([{transform:motion(122),opacity:0},{transform:'none',opacity:1}],timing)
-  }else{
-   animate(old,[{transform,opacity},{transform:'scale(.94)',filter:'blur(9px)',opacity:0}],285).onfinish=()=>old.remove()
-   animate(pic,[{transform:'scale(.94)',opacity:0,filter:'blur(9px)'},{opacity:1,transform:'none',filter:'blur(0)'}],440)
-  }
- }
  if(old&&slide&&!reduced.matches){
  const source=$('#words'),ghost=source.cloneNode(true)
  ghost.removeAttribute('id');ghost.removeAttribute('aria-live');ghost.setAttribute('aria-hidden','true')
@@ -119,6 +94,32 @@ async function change(n,t=type,dir=1){
  if(old&&slide)for(const el of [$('#words')]){
  el.getAnimations().forEach(a=>a.cancel())
  animate(el,[{filter:'blur(13px)',opacity:0},{filter:'blur(9px)',opacity:.05,offset:.22},{filter:'blur(0)',opacity:1}],580)
+ }
+ // Commit the selection before waiting for the new image, even on a slow connection.
+ const id=++sequence
+ const image=photo(n,t)
+ if(!image.complete && stage.childElementCount){
+  try{await image.decode()}catch{image.removeAttribute('srcset');image.src=src(n,t,200)}
+ }
+ if(id!==sequence)return
+ const pic=document.createElement('div')
+ pic.className='scoop '+t
+ pic.append(image.cloneNode())
+ stage.append(pic)
+ if(old){
+  while(stage.childElementCount>2)stage.firstChild.remove()
+  const {transform,opacity}=getComputedStyle(old)
+  old.getAnimations().forEach(a=>a.cancel())
+  old.style.transform=''
+  const motion=x=>'translate3d('+x*dir+'%,0,0)'
+  if(slide){
+   const timing={duration:reduced.matches?0:690,easing:'cubic-bezier(.53,.015,.18,1)'}
+   old.animate([{transform,opacity},{transform:motion(-122),opacity:0}],timing).onfinish=()=>old.remove()
+   pic.animate([{transform:motion(122),opacity:0},{transform:'none',opacity:1}],timing)
+  }else{
+   animate(old,[{transform,opacity},{transform:'scale(.94)',filter:'blur(9px)',opacity:0}],285).onfinish=()=>old.remove()
+   animate(pic,[{transform:'scale(.94)',opacity:0,filter:'blur(9px)'},{opacity:1,transform:'none',filter:'blur(0)'}],440)
+  }
  }
 }
 function step(d){change((i+d+5)%5,type,d)}
