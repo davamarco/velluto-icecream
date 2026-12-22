@@ -1,786 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Velluto — Italian gelato in the heart of Manhattan, New York. Artisan craftsmanship since 1958. Order ahead for pickup or drive-thru.">
-  <title>Velluto · New York</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velluto — Italian Gelato in New York · A David Marco concept</title>
+<meta name="description" content="Explore five gelato flavors and build a tasting trio. A fictional New York gelateria designed by David Marco Web Studio.">
+<meta name="theme-color" content="#fffaf5">
+<meta name="robots" content="noindex">
+<link rel="icon" href="wordmark.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="atelier.css">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-
-  <!-- Film grain overlay -->
-  <div class="grain" aria-hidden="true"></div>
-
-  <!-- =========================================================
-       HEADER
-       ========================================================= -->
-  <header id="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="nav-logo">Velluto</a>
-      <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="index.html"          class="nav-link active">Home</a>
-        <a href="about.html"          class="nav-link">About</a>
-        <a href="#menu-section"       class="nav-link">Menu</a>
-        <a href="#order-section"      class="nav-link">Order Ahead</a>
-        <a href="contacts.html"       class="nav-link">Contact</a>
-        <a href="career.html"         class="nav-link">Careers</a>
-      </nav>
-      <button id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
-        <svg id="icon-burger" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-          <line x1="3" y1="7"  x2="23" y2="7"/>
-          <line x1="3" y1="13" x2="23" y2="13"/>
-          <line x1="3" y1="19" x2="23" y2="19"/>
-        </svg>
-        <svg id="icon-close" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="display:none;">
-          <line x1="4" y1="4" x2="22" y2="22"/>
-          <line x1="22" y1="4" x2="4" y2="22"/>
-        </svg>
-      </button>
-    </div>
-    <nav id="mobile-nav" aria-label="Mobile navigation">
-      <a href="index.html"    class="nav-link active">Home</a>
-      <a href="about.html"    class="nav-link">About</a>
-      <a href="#menu-section" class="nav-link">Menu</a>
-      <a href="#order-section" class="nav-link">Order Ahead</a>
-      <a href="contacts.html" class="nav-link">Contact</a>
-      <a href="career.html"   class="nav-link">Careers</a>
-    </nav>
-  </header>
-
-  <!-- =========================================================
-       HERO — the one deliberate animation moment on this page
-       ========================================================= -->
-  <section id="hero" aria-label="Hero">
-
-    <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
-      <source src="images/hero-video.mp4" type="video/mp4">
-    </video>
-
-    <div class="hero-inner">
-      <div class="hero-text">
-
-        <h1 class="hero-title" aria-label="Beyond the usual">
-          <span class="hero-title-line">
-            <span class="hero-word" style="--wd:0ms">Beyond</span>
-          </span>
-          <span class="hero-title-line">
-            <span class="hero-word" style="--wd:110ms">the usual</span>
-          </span>
-        </h1>
-
-        <p class="hero-sub">
-          <span class="hero-sub-word" style="--wd:340ms">Every scoop tells a story.</span>
-        </p>
-
-        <div class="hero-cta-wrap">
-          <a href="#menu-section" class="btn-hero">Our Assortment</a>
-          <a href="#order-section" class="btn-hero-outline">Order Ahead</a>
-        </div>
-
-      </div>
-    </div>
-
-  </section>
-
-  <!-- =========================================================
-       MENU / ASSORTMENT — "The Case"
-       ========================================================= -->
-  <section id="menu-section" aria-labelledby="menu-heading">
-
-    <div class="section-header-editorial">
-      <div class="left">
-        <span class="kicker">The Case</span>
-        <h2 class="section-title" id="menu-heading">Our Five Flavors</h2>
-        <span class="accent-line" style="margin-top:18px; max-width:460px;"></span>
-      </div>
-    </div>
-
-    <div class="product-grid">
-
-      <article class="product-card" tabindex="0" role="button"
-        data-flavor="galaxy"
-        data-title="Galaxy Crunch"
-        data-desc="Decadent dark chocolate and caramel scoops, loaded with chopped candy bar pieces and rich caramel drizzle."
-        data-cone-price="$6.50"
-        data-bowl-price="$8.50"
-        data-img-cone="images/galaxy-cone.jpg"
-        data-img-bowl="images/galaxy-bowl.jpg">
-        <div class="card-image">
-          <img src="images/galaxy-cone.jpg" alt="Galaxy Crunch" loading="lazy">
-        </div>
-        <div class="card-info">
-          <h3 class="card-title">Galaxy Crunch</h3>
-          <p class="card-desc">Dark chocolate and caramel with chopped candy bar pieces and rich caramel drizzle</p>
-        </div>
-      </article>
-
-      <article class="product-card" tabindex="0" role="button"
-        data-flavor="velvet"
-        data-title="Velvet Bloom"
-        data-desc="Red velvet and creamy white swirl, topped with fresh raspberries and white chocolate curls."
-        data-cone-price="$6.50"
-        data-bowl-price="$8.50"
-        data-img-cone="images/velvet-cone.jpg"
-        data-img-bowl="images/velvet-bowl.jpg">
-        <div class="card-image">
-          <img src="images/velvet-cone.jpg" alt="Velvet Bloom" loading="lazy">
-        </div>
-        <div class="card-info">
-          <h3 class="card-title">Velvet Bloom</h3>
-          <p class="card-desc">Red velvet and white swirl, topped with fresh raspberries and white chocolate curls</p>
-        </div>
-      </article>
-
-      <article class="product-card product-card--bestseller" tabindex="0" role="button"
-        data-flavor="yuzu"
-        data-title="Yuzu Matcha Garden"
-        data-desc="Vibrant matcha and cream swirl, topped with fresh lychee, toasted coconut, and yuzu caramel drizzle."
-        data-cone-price="$6.50"
-        data-bowl-price="$8.50"
-        data-img-cone="images/yuzu-cone.jpg"
-        data-img-bowl="images/yuzu-bowl.jpg">
-        <div class="card-image">
-          <img src="images/yuzu-cone.jpg" alt="Yuzu Matcha Garden" loading="lazy">
-          <span class="card-bestseller" aria-label="Best Seller">Best Seller</span>
-        </div>
-        <div class="card-info">
-          <h3 class="card-title">Yuzu Matcha Garden</h3>
-          <p class="card-desc">Matcha and cream swirl, topped with lychee, toasted coconut, and yuzu caramel drizzle</p>
-        </div>
-      </article>
-
-      <article class="product-card" tabindex="0" role="button"
-        data-flavor="violet"
-        data-title="Violet Crumble"
-        data-desc="Blueberry and cream swirl, topped with caramelized biscuit crumble and fresh blueberries."
-        data-cone-price="$6.50"
-        data-bowl-price="$8.50"
-        data-img-cone="images/violet-cone.jpg"
-        data-img-bowl="images/violet-bowl.jpg">
-        <div class="card-image">
-          <img src="images/violet-cone.jpg" alt="Violet Crumble" loading="lazy">
-        </div>
-        <div class="card-info">
-          <h3 class="card-title">Violet Crumble</h3>
-          <p class="card-desc">Blueberry and cream swirl, topped with caramelized biscuit crumble and fresh blueberries</p>
-        </div>
-      </article>
-
-      <article class="product-card" tabindex="0" role="button"
-        data-flavor="sesame"
-        data-title="Black Sesame Gold"
-        data-desc="Black sesame and golden caramel scoops, topped with roasted hazelnuts and honeycomb pieces."
-        data-cone-price="$6.50"
-        data-bowl-price="$8.50"
-        data-img-cone="images/sesame-cone.jpg"
-        data-img-bowl="images/sesame-bowl.jpg">
-        <div class="card-image">
-          <img src="images/sesame-cone.jpg" alt="Black Sesame Gold" loading="lazy">
-        </div>
-        <div class="card-info">
-          <h3 class="card-title">Black Sesame Gold</h3>
-          <p class="card-desc">Black sesame and golden caramel, topped with roasted hazelnuts and honeycomb pieces</p>
-        </div>
-      </article>
-
-    </div>
-
-    <!-- Wave divider: menu → order -->
-    <div class="drip-divider" aria-hidden="true" style="bottom:-1px;">
-      <svg viewBox="0 0 1440 72" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="#E7D8BC">
-        <path d="M0,38 C110,14 220,58 380,32 C510,10 610,52 760,26 C890,4 1010,46 1140,22 C1255,2 1360,42 1440,18 L1440,72 L0,72 Z"/>
-      </svg>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       ORDER AHEAD
-       ========================================================= -->
-  <section id="order-section" class="order-section" aria-labelledby="order-heading">
-    <div class="order-inner">
-
-      <span class="kicker">Skip the Line</span>
-      <h2 class="section-title" id="order-heading">Order Ahead</h2>
-      <span class="accent-line" style="margin-top:18px; max-width:280px;"></span>
-
-      <p class="order-intro-text">
-        Tell us what you're craving and when you'll swing by — we'll have it ready.
-        Pickup at either boutique, or drive-thru at Fifth Avenue.
-      </p>
-
-      <form class="order-form" id="order-form" novalidate aria-label="Pre-order form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-
-        <h3 class="form-section-title">Your Details</h3>
-        <div class="form-grid-2">
-          <div class="form-group">
-            <label for="order-name" class="form-label">Name <span class="req" aria-hidden="true">*</span></label>
-            <input type="text" id="order-name" name="customer_name" class="form-input" placeholder="Your name" required autocomplete="name">
-          </div>
-          <div class="form-group">
-            <label for="order-phone" class="form-label">Phone <span class="req" aria-hidden="true">*</span></label>
-            <input type="tel" id="order-phone" name="customer_phone" class="form-input" placeholder="+1 (___) ___-____" required autocomplete="tel">
-          </div>
-        </div>
-
-        <hr class="form-divider" aria-hidden="true">
-        <h3 class="form-section-title">Pickup</h3>
-
-        <div class="form-group">
-          <label class="form-label">How would you like to collect it? <span class="req" aria-hidden="true">*</span></label>
-          <div class="pickup-toggle" role="radiogroup" aria-label="Pickup method">
-            <label class="pickup-option">
-              <input type="radio" name="pickup_method" value="Counter pickup" id="pickup-counter" checked>
-              <span>
-                <span class="pickup-option-label">Pick up at counter</span>
-                <span class="pickup-option-hint">Available at both locations</span>
-              </span>
-            </label>
-            <label class="pickup-option">
-              <input type="radio" name="pickup_method" value="Drive-thru" id="pickup-drivethru">
-              <span>
-                <span class="pickup-option-label">Drive-thru</span>
-                <span class="pickup-option-hint">Fifth Avenue location only</span>
-              </span>
-            </label>
-          </div>
-        </div>
-
-        <div class="form-grid-2">
-          <div class="form-group">
-            <label for="order-location" class="form-label">Location <span class="req" aria-hidden="true">*</span></label>
-            <select id="order-location" name="location" class="form-select" required>
-              <option value="W 44th Street, Times Square">W 44th Street · Times Square</option>
-              <option value="Fifth Avenue">Fifth Avenue</option>
-            </select>
-            <p class="form-hint" id="location-hint">Both boutiques take counter pickup orders.</p>
-          </div>
-          <div class="form-group form-grid-2" style="gap:16px; margin-bottom:0;">
-            <div>
-              <label for="order-date" class="form-label">Date <span class="req" aria-hidden="true">*</span></label>
-              <input type="date" id="order-date" name="pickup_date" class="form-input" required>
-            </div>
-            <div>
-              <label for="order-time" class="form-label">Time <span class="req" aria-hidden="true">*</span></label>
-              <input type="time" id="order-time" name="pickup_time" class="form-input" required>
-            </div>
-          </div>
-        </div>
-
-        <hr class="form-divider" aria-hidden="true">
-        <h3 class="form-section-title">Your Order</h3>
-
-        <div class="order-items" id="order-items">
-          <div class="order-item-row" data-order-row>
-            <div class="form-group" style="margin-bottom:0;">
-              <label class="form-label" for="flavor-1">Flavor</label>
-              <select class="form-select" id="flavor-1" name="flavor[]" required>
-                <option value="Galaxy Crunch">Galaxy Crunch</option>
-                <option value="Velvet Bloom">Velvet Bloom</option>
-                <option value="Yuzu Matcha Garden">Yuzu Matcha Garden</option>
-                <option value="Violet Crumble">Violet Crumble</option>
-                <option value="Black Sesame Gold">Black Sesame Gold</option>
-              </select>
-            </div>
-            <div class="form-group" style="margin-bottom:0;">
-              <label class="form-label" for="format-1">Format</label>
-              <select class="form-select" id="format-1" name="format[]" required>
-                <option value="Cone">Cone</option>
-                <option value="Bowl">Bowl</option>
-              </select>
-            </div>
-            <div class="form-group" style="margin-bottom:0;">
-              <label class="form-label" for="qty-1">Qty</label>
-              <input class="form-input" type="number" id="qty-1" name="qty[]" min="1" value="1" required>
-            </div>
-            <button type="button" class="order-item-remove" aria-label="Remove this item" disabled>&times;</button>
-          </div>
-        </div>
-        <div class="order-add-row">
-          <button type="button" class="btn-add-item" id="add-item-btn">+ Add another flavor</button>
-        </div>
-
-        <div class="form-group" style="margin-top:30px;">
-          <label for="order-notes" class="form-label">Notes</label>
-          <textarea id="order-notes" name="notes" class="form-textarea" rows="3" placeholder="Allergies, extra toppings, anything we should know..."></textarea>
-        </div>
-
-        <div class="order-submit-row">
-          <button type="submit" class="btn-brass" id="order-submit-btn">Place Pre-Order</button>
-          <p class="order-fallback-note">
-            Form not working? <a href="mailto:hello@velluto.nyc?subject=Pre-Order" id="order-mailto-fallback">Email your order to hello@velluto.nyc</a> instead.
-          </p>
-        </div>
-
-        <div class="order-status" id="order-status" role="status" aria-live="polite"></div>
-
-      </form>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       FAQ
-       ========================================================= -->
-  <section class="faq-section" aria-labelledby="faq-heading">
-    <div class="faq-inner">
-
-      <div class="faq-header">
-        <h2 class="section-title-cream" id="faq-heading">FAQ</h2>
-        <span class="gold-line" style="margin: 22px auto 0;"></span>
-      </div>
-
-      <ul class="faq-list" role="list">
-
-        <li class="faq-item">
-          <button class="faq-trigger" aria-expanded="false">
-            <span class="faq-question">Are your ingredients truly natural, with no artificial additives?</span>
-            <span class="faq-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                <line x1="8" y1="2" x2="8" y2="14"/><line x1="2" y1="8" x2="14" y2="8"/>
-              </svg>
-            </span>
-          </button>
-          <div class="faq-body" role="region">
-            <p class="faq-answer">
-              Absolutely. Every batch of Velluto gelato is made exclusively with natural ingredients — no artificial colors, flavors, or preservatives, ever. We source Sicilian pistachios, Madagascan vanilla pods, Belgian Callebaut chocolate, and seasonal fruits directly from trusted growers. What goes into our gelato is exactly what you'd find in a fine kitchen, simply taken further.
-            </p>
-          </div>
-        </li>
-
-        <li class="faq-item">
-          <button class="faq-trigger" aria-expanded="false">
-            <span class="faq-question">What makes Velluto different from regular ice cream?</span>
-            <span class="faq-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                <line x1="8" y1="2" x2="8" y2="14"/><line x1="2" y1="8" x2="14" y2="8"/>
-              </svg>
-            </span>
-          </button>
-          <div class="faq-body" role="region">
-            <p class="faq-answer">
-              Gelato and ice cream are fundamentally different experiences. Our gelato contains significantly less air and less fat than conventional ice cream, resulting in a denser, silkier texture and a far more intense flavor in every spoonful. We also use the 72-hour slow-chill method perfected by the Martini family in Florence in 1958 — a process that preserves the full depth and aroma of every natural ingredient. One taste and you'll understand the difference immediately.
-            </p>
-          </div>
-        </li>
-
-        <li class="faq-item">
-          <button class="faq-trigger" aria-expanded="false">
-            <span class="faq-question">Where can I find Velluto in New York?</span>
-            <span class="faq-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                <line x1="8" y1="2" x2="8" y2="14"/><line x1="2" y1="8" x2="14" y2="8"/>
-              </svg>
-            </span>
-          </button>
-          <div class="faq-body" role="region">
-            <p class="faq-answer">
-              Velluto currently has two Manhattan locations. Our flagship boutique is on W 44th Street, just steps from Times Square — the spot that started it all in 2019. Our second location is on Fifth Avenue, open seven days a week. Full addresses, hours, and directions are on our <a href="contacts.html">Contact page</a>.
-            </p>
-          </div>
-        </li>
-
-        <li class="faq-item">
-          <button class="faq-trigger" aria-expanded="false">
-            <span class="faq-question">Do you offer options for dietary restrictions?</span>
-            <span class="faq-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                <line x1="8" y1="2" x2="8" y2="14"/><line x1="2" y1="8" x2="14" y2="8"/>
-              </svg>
-            </span>
-          </button>
-          <div class="faq-body" role="region">
-            <p class="faq-answer">
-              Yes. Alongside our classic gelato range we offer a rotating selection of dairy-free and vegan sorbetti made with the same commitment to natural ingredients. Full allergen information — including nuts, dairy, gluten, and eggs — is clearly displayed in-store and available on request. Our team is always happy to guide you toward the right choice for your needs.
-            </p>
-          </div>
-        </li>
-
-        <li class="faq-item">
-          <button class="faq-trigger" aria-expanded="false">
-            <span class="faq-question">Can I order Velluto for events or private occasions?</span>
-            <span class="faq-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                <line x1="8" y1="2" x2="8" y2="14"/><line x1="2" y1="8" x2="14" y2="8"/>
-              </svg>
-            </span>
-          </button>
-          <div class="faq-body" role="region">
-            <p class="faq-answer">
-              We do. From intimate dinner parties to corporate gatherings, Velluto offers curated gelato experiences for private occasions across Manhattan. Our team works with you to select flavors, presentation formats, and quantities tailored to your event. Reach out through our <a href="contacts.html">Contact page</a> and we'll take care of everything else.
-            </p>
-          </div>
-        </li>
-
-      </ul>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       FOOTER
-       ========================================================= -->
-  <footer id="site-footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo">Velluto</a>
-        <p class="footer-tagline">New York City</p>
-      </div>
-      <nav class="social-links" aria-label="Social media">
-        <a href="#" class="social-link" aria-label="Instagram" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-        </a>
-        <a href="#" class="social-link" aria-label="X (Twitter)" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.26 5.632 5.905-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </a>
-        <a href="#" class="social-link" aria-label="Facebook" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-        </a>
-        <a href="#" class="social-link" aria-label="TikTok" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.19 8.19 0 004.79 1.53V6.77a4.85 4.85 0 01-1.02-.08z"/></svg>
-        </a>
-      </nav>
-      <p class="footer-bottom">
-        &copy; 2026 Velluto. All rights reserved. &nbsp;&middot;&nbsp;New York City
-      </p>
-    </div>
-  </footer>
-
-  <!-- =========================================================
-       FLAVOR MODAL
-       ========================================================= -->
-  <div id="flavor-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-flavor-title">
-    <div class="modal-panel">
-
-      <button class="modal-close" id="modal-close-btn" aria-label="Close">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-          <line x1="2" y1="2" x2="16" y2="16"/><line x1="16" y1="2" x2="2" y2="16"/>
-        </svg>
-      </button>
-
-      <div class="modal-image-side">
-        <div class="modal-img-wrap">
-          <div class="modal-img-ph" id="modal-ph-cone"></div>
-          <div class="modal-img-ph" id="modal-ph-bowl"></div>
-          <div class="modal-img-label" id="modal-img-label">Cone</div>
-        </div>
-      </div>
-
-      <div class="modal-info-side">
-        <p class="kicker modal-flavor-label">Choice</p>
-        <h2 class="modal-flavor-title" id="modal-flavor-title"></h2>
-        <p class="modal-flavor-desc" id="modal-flavor-desc"></p>
-        <div class="modal-switcher">
-          <button class="modal-switcher-btn active" id="btn-cone" data-format="cone">
-            <span class="switcher-name">Cone</span>
-            <span class="switcher-price" id="modal-cone-price"></span>
-          </button>
-          <button class="modal-switcher-btn" id="btn-bowl" data-format="bowl">
-            <span class="switcher-name">Bowl</span>
-            <span class="switcher-price" id="modal-bowl-price"></span>
-          </button>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- =========================================================
-       SCRIPTS
-       ========================================================= -->
-  <script>
-  (() => {
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    /* ── Header scroll ── */
-    const header = document.getElementById('site-header');
-    window.addEventListener('scroll', () => {
-      header.classList.toggle('scrolled', window.scrollY > 55);
-    }, { passive: true });
-
-    /* ── Mobile menu ── */
-    const toggle    = document.getElementById('menu-toggle');
-    const mobileNav = document.getElementById('mobile-nav');
-    const iBurger   = document.getElementById('icon-burger');
-    const iClose    = document.getElementById('icon-close');
-    toggle.addEventListener('click', () => {
-      const open = mobileNav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open);
-      iBurger.style.display = open ? 'none' : '';
-      iClose.style.display  = open ? ''     : 'none';
-    });
-    mobileNav.querySelectorAll('.nav-link').forEach(l => l.addEventListener('click', () => {
-      mobileNav.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-      iBurger.style.display = '';
-      iClose.style.display  = 'none';
-    }));
-
-    /* ── Smooth scroll for in-page anchors ── */
-    function smoothScrollTo(targetEl, duration) {
-      const html   = document.documentElement;
-      html.style.scrollBehavior = 'auto';
-      const startY  = window.scrollY;
-      const targetY = targetEl.getBoundingClientRect().top + startY;
-      const dist    = targetY - startY;
-      let start = null;
-      function easeOut(t) { return 1 - Math.pow(1 - t, 3); }
-      function step(ts) {
-        if (!start) start = ts;
-        const p = Math.min((ts - start) / duration, 1);
-        window.scrollTo(0, startY + dist * easeOut(p));
-        if (p < 1) requestAnimationFrame(step);
-        else html.style.scrollBehavior = '';
-      }
-      requestAnimationFrame(step);
-    }
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      const id = a.getAttribute('href').slice(1);
-      const target = document.getElementById(id);
-      if (!target) return;
-      a.addEventListener('click', e => {
-        e.preventDefault();
-        smoothScrollTo(target, reduced ? 0 : 850);
-      });
-    });
-
-    /* ── Hero text: load animation (fires on page load, not scroll) — the one signature moment ── */
-    const heroText = document.querySelector('.hero-text');
-    if (heroText) {
-      if (reduced) {
-        heroText.classList.add('loaded');
-      } else {
-        requestAnimationFrame(() => requestAnimationFrame(() => heroText.classList.add('loaded')));
-      }
-    }
-
-    /* ── Flavor Modal ── */
-    const modal     = document.getElementById('flavor-modal');
-    const modalTitle = document.getElementById('modal-flavor-title');
-    const modalDesc  = document.getElementById('modal-flavor-desc');
-    const modalConePrice = document.getElementById('modal-cone-price');
-    const modalBowlPrice = document.getElementById('modal-bowl-price');
-    const phCone  = document.getElementById('modal-ph-cone');
-    const phBowl  = document.getElementById('modal-ph-bowl');
-    const btnCone    = document.getElementById('btn-cone');
-    const btnBowl    = document.getElementById('btn-bowl');
-    const imgLabel   = document.getElementById('modal-img-label');
-
-    const flavorClasses = ['flavor-galaxy','flavor-velvet','flavor-yuzu','flavor-violet','flavor-sesame'];
-
-    function setFlavorClass(el, cls) {
-      el.classList.remove(...flavorClasses);
-      if (cls) el.classList.add(cls);
-    }
-
-    function setPhImage(el, imgSrc, colorCls) {
-      if (imgSrc) {
-        el.style.backgroundImage = `url('${imgSrc}')`;
-        el.style.backgroundSize  = 'cover';
-        el.style.backgroundPosition = 'center';
-        el.classList.remove(...flavorClasses);
-      } else {
-        el.style.backgroundImage = '';
-        el.style.backgroundSize  = '';
-        el.style.backgroundPosition = '';
-        setFlavorClass(el, colorCls);
-      }
-    }
-
-    let lastActiveCard = null;
-
-    function openModal(card) {
-      const cls      = 'flavor-' + card.dataset.flavor;
-      const imgCone  = card.dataset.imgCone || '';
-      const imgBowl  = card.dataset.imgBowl || '';
-
-      modalTitle.textContent = card.dataset.title;
-      modalDesc.textContent  = card.dataset.desc;
-      modalConePrice.textContent = card.dataset.conePrice;
-      modalBowlPrice.textContent = card.dataset.bowlPrice;
-
-      setPhImage(phCone, imgCone, cls);
-      setPhImage(phBowl, imgBowl, cls);
-      phCone.classList.add('active');
-      phBowl.classList.remove('active');
-
-      btnCone.classList.add('active');
-      btnBowl.classList.remove('active');
-      imgLabel.textContent = 'Cone';
-
-      lastActiveCard = card;
-      modal.classList.add('is-open');
-      document.body.style.overflow = 'hidden';
-      modal.querySelector('.modal-close').focus();
-    }
-
-    function closeModal() {
-      modal.classList.remove('is-open');
-      document.body.style.overflow = '';
-      if (lastActiveCard) lastActiveCard.focus();
-    }
-
-    document.querySelectorAll('.product-card[data-flavor]').forEach(card => {
-      card.style.cursor = 'pointer';
-      card.addEventListener('click', () => openModal(card));
-      card.addEventListener('keydown', e => {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(card); }
-      });
-    });
-
-    document.getElementById('modal-close-btn').addEventListener('click', closeModal);
-    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
-    });
-
-    [btnCone, btnBowl].forEach(btn => {
-      btn.addEventListener('click', () => {
-        const isCone = btn.dataset.format === 'cone';
-        btnCone.classList.toggle('active', isCone);
-        btnBowl.classList.toggle('active', !isCone);
-        phCone.classList.toggle('active', isCone);
-        phBowl.classList.toggle('active', !isCone);
-        imgLabel.textContent = isCone ? 'Cone' : 'Bowl';
-      });
-    });
-
-    /* ── FAQ Accordion ── */
-    document.querySelectorAll('.faq-trigger').forEach(trigger => {
-      trigger.addEventListener('click', () => {
-        const item   = trigger.closest('.faq-item');
-        const isOpen = item.classList.contains('is-open');
-        document.querySelectorAll('.faq-item.is-open').forEach(i => {
-          i.classList.remove('is-open');
-          i.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
-        });
-        if (!isOpen) {
-          item.classList.add('is-open');
-          trigger.setAttribute('aria-expanded', 'true');
-        }
-      });
-    });
-
-    /* ── Order Ahead: pickup method restricts location ── */
-    const pickupCounter  = document.getElementById('pickup-counter');
-    const pickupDrivethru = document.getElementById('pickup-drivethru');
-    const locationSelect = document.getElementById('order-location');
-    const locationHint   = document.getElementById('location-hint');
-    const FIFTH_AVE = 'Fifth Avenue';
-
-    function applyPickupMethod() {
-      if (pickupDrivethru.checked) {
-        locationSelect.value = FIFTH_AVE;
-        Array.from(locationSelect.options).forEach(opt => {
-          opt.disabled = opt.value !== FIFTH_AVE;
-        });
-        locationHint.textContent = 'Drive-thru is available at the Fifth Avenue location only.';
-      } else {
-        Array.from(locationSelect.options).forEach(opt => { opt.disabled = false; });
-        locationHint.textContent = 'Both boutiques take counter pickup orders.';
-      }
-    }
-    [pickupCounter, pickupDrivethru].forEach(r => r.addEventListener('change', applyPickupMethod));
-    applyPickupMethod();
-
-    /* ── Order Ahead: repeatable flavor rows ── */
-    const orderItems  = document.getElementById('order-items');
-    const addItemBtn  = document.getElementById('add-item-btn');
-    let rowCount = 1;
-
-    function refreshRemoveButtons() {
-      const rows = orderItems.querySelectorAll('[data-order-row]');
-      rows.forEach(row => {
-        row.querySelector('.order-item-remove').disabled = rows.length <= 1;
-      });
-    }
-
-    addItemBtn.addEventListener('click', () => {
-      rowCount++;
-      const template = orderItems.querySelector('[data-order-row]');
-      const clone = template.cloneNode(true);
-      clone.querySelectorAll('select, input').forEach(field => {
-        const base = field.name.replace('[]', '');
-        field.id = `${base}-${rowCount}`;
-        if (field.tagName === 'SELECT') field.selectedIndex = 0;
-        if (field.type === 'number') field.value = 1;
-      });
-      clone.querySelectorAll('label').forEach((label, i) => {
-        const fields = clone.querySelectorAll('select, input');
-        label.setAttribute('for', fields[i].id);
-      });
-      clone.querySelector('.order-item-remove').disabled = false;
-      orderItems.appendChild(clone);
-      refreshRemoveButtons();
-    });
-
-    orderItems.addEventListener('click', e => {
-      const btn = e.target.closest('.order-item-remove');
-      if (!btn || btn.disabled) return;
-      btn.closest('[data-order-row]').remove();
-      refreshRemoveButtons();
-    });
-
-    /* ── Order Ahead: mailto fallback reflects current form state ── */
-    const orderForm    = document.getElementById('order-form');
-    const mailtoLink   = document.getElementById('order-mailto-fallback');
-
-    function buildMailtoHref() {
-      const name  = orderForm.customer_name.value || '(name)';
-      const phone = orderForm.customer_phone.value || '(phone)';
-      const method = orderForm.pickup_method.value;
-      const loc   = orderForm.location.value;
-      const date  = orderForm.pickup_date.value || '(date)';
-      const time  = orderForm.pickup_time.value || '(time)';
-      const flavors = Array.from(orderForm.querySelectorAll('[name="flavor[]"]'));
-      const formats  = Array.from(orderForm.querySelectorAll('[name="format[]"]'));
-      const qtys     = Array.from(orderForm.querySelectorAll('[name="qty[]"]'));
-      const items = flavors.map((f, i) => `- ${qtys[i].value} x ${f.value} (${formats[i].value})`).join('\n');
-      const notes = orderForm.notes.value;
-
-      const body = `Name: ${name}\nPhone: ${phone}\nPickup: ${method} — ${loc}\nWhen: ${date} ${time}\n\nOrder:\n${items}\n\nNotes: ${notes}`;
-      return `mailto:hello@velluto.nyc?subject=${encodeURIComponent('Pre-Order — ' + name)}&body=${encodeURIComponent(body)}`;
-    }
-    mailtoLink.addEventListener('click', () => { mailtoLink.href = buildMailtoHref(); });
-
-    /* ── Order Ahead: submit via Formspree, no page reload ── */
-    const orderStatus = document.getElementById('order-status');
-    const orderSubmit = document.getElementById('order-submit-btn');
-
-    orderForm.addEventListener('submit', async e => {
-      e.preventDefault();
-      orderSubmit.disabled = true;
-      orderSubmit.textContent = 'Sending…';
-      orderStatus.className = 'order-status visible';
-      orderStatus.textContent = 'Sending your order…';
-
-      try {
-        const res = await fetch(orderForm.action, {
-          method: 'POST',
-          body: new FormData(orderForm),
-          headers: { 'Accept': 'application/json' },
-        });
-        if (res.ok) {
-          orderStatus.className = 'order-status visible';
-          orderStatus.textContent = "Thank you — your pre-order is in. We'll see you at pickup time.";
-          orderForm.reset();
-          applyPickupMethod();
-        } else {
-          throw new Error('Formspree error');
-        }
-      } catch (err) {
-        orderStatus.className = 'order-status visible is-error';
-        orderStatus.innerHTML = `We couldn't send that automatically. Please use the <a href="${buildMailtoHref()}">email fallback below</a> instead.`;
-      } finally {
-        orderSubmit.disabled = false;
-        orderSubmit.textContent = 'Place Pre-Order';
-      }
-    });
-
-  })();
-  </script>
-
-
-</body>
-</html>
+<body id="top">
+<a class="skip" href="#flavors">Skip to flavors</a>
+<header>
+<a href="#top" class="logo" aria-label="Velluto home"><img class="wordmark" src="wordmark.svg" alt="Velluto"></a>
+<nav aria-label="Main"><a href="#flavors">Flavors</a><a href="#flight">Build a trio</a><a href="#story">Our story</a><a href="#faq">FAQ</a><a href="#locations">Locations</a></nav>
+<div class="tools"><button id="bag" class="glass" aria-label="Open bag"><svg width="22" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8H20L22 21H2Z M8 11V6a4 4 0 018 0v5"/></svg><span class="label">Bag</span><span id="count">0</span></button><button id="menu" aria-label="Open menu"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8H22M2 16H22"/></svg></button></div>
+</header>
+<main>
+<div class="hero"><section class="copy"><div class="kicker">Italian gelato &nbsp; · &nbsp; New York</div>
+<div id="words" aria-live="polite"><h1></h1><p></p></div>
+<div class="order">
+<div class="switch" role="group" aria-label="Serving style">
+  <div class="lens"></div>
+  <button id="cone" aria-pressed="false">
+    <svg viewBox="0 0 36 44"><path d="M7 19C2 19 2 13 6 12C7 0 28 0 30 12C35 13 34 19 29 19ZM8 19L18 41L28 19M11 26L19 19M15 33L27 21M9 20L21 32M17 19L25 26M11 11Q12 7 16 7"/></svg>
+    <span>Cone<b>$6.50</b></span>
+  </button>
+  <button id="cup" aria-pressed="true">
+    <svg viewBox="0 0 36 44"><path d="M5 19C1 15 6 11 8 11C11 -1 24 4 25 10Q35 12 31 19M5 19H31Q36 21 31 24H5Q0 21 5 19ZM5 24L8 37Q18 41 28 37L31 24M10 15Q12 11 16 12M13 29L14 34"/></svg>
+    <span>Cup<b>$8.50</b></span>
+  </button>
+</div>
+<button class="primary" id="add"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><path d="M3 10H17M10 3V17"/></svg>Add to bag <span id="price"></span></button></div></section>
+<section class="art"><div class="stage" aria-label="Swipe to change flavor"></div><div class="controls"><button id="prev" aria-label="Previous flavor"><svg viewBox="0 0 24 24"><path d="M21 12H3M11 4L3 12L11 20"/></svg></button><div id="palette"></div><button id="next" aria-label="Next flavor"><svg viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12L13 20"/></svg></button></div></section></div>
+<div class="pages">
+<section id="flavors" class="wrap block">
+<div class="intro"><div><div class="kicker">The gelato counter</div><h2>All five <em>flavors</em></h2></div>
+<p>Choose a flavor to see what’s inside.<br>Cones $6.50 &nbsp; · &nbsp; Cups $8.50</p></div>
+<div id="catalog"></div>
+</section>
+<section id="flight">
+<div class="wrap duo block">
+<div class="flight-copy">
+<div class="kicker">Three mini cups · $12</div>
+<h2>Make it <em>three.</em></h2>
+<p>Tap a cup to change its flavor, or keep our picks. Repeats are welcome.</p>
+</div>
+<div class="flight-visual">
+<div id="tray" class="cups"></div>
+
+</div>
+<div class="flight-input">
+<div class="row"><strong class="selection">Your trio</strong><button id="mix" class="mix text-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 6H5C11 6 13 18 19 18H22M2 18H5Q8 18 10 14M14 10Q17 6 19 6H22M18 2L22 6L18 10M18 14L22 18L18 22"/></svg> Surprise me</button></div>
+<div class="flavorRows" aria-live="polite"></div>
+<button class="primary action saveTrio" id="addFlight">Add trio to bag <span>$12.00</span></button>
+</div>
+</div>
+</section>
+<section id="story" class="wrap block duo">
+<div class="portrait"><img src="images/midtown.webp" loading="lazy" alt="Velluto’s sidewalk tables under a red and white striped awning in Manhattan">
+<svg class="stamp" viewBox="0 0 160 160" aria-hidden="true"><defs><path id="ring" d="M80 80m-57 0a57 57 0 1 1 114 0a57 57 0 1 1 -114 0"/></defs>
+<text><textPath href="#ring" textLength="358">FLORENCE • NEW YORK • VELLUTO • </textPath></text><text class="year" x="80" y="90" text-anchor="middle">1958</text></svg></div>
+<div><div class="kicker">Our story</div>
+<h2>From Florence<br>to <em>New York.</em></h2>
+<p>In 1958, Giuseppe Martini opened a little shop on Via del Corso. He called it Velluto, the Italian word for velvet. That was how he wanted the first spoonful to feel.</p>
+<p>His grandson Alessandro brought the family recipes to West 44th Street in 2019. These days, a batch of vanilla might meet tart raspberries or a ribbon of black sesame caramel. We still fold it by hand.</p>
+<a class="line" href="#locations">Find a shop <span>↘</span></a>
+</div>
+</section>
+
+<section class="wrap block duo" id="faq">
+<div><div class="kicker">Good to know</div><h2>Any <em>questions?</em></h2><button class="line" id="contact">Contact us <span>↗</span></button></div>
+<div>
+<details><summary>Can I place a real order?</summary><p>Velluto is a portfolio project by David Marco Web Studio. Try the entire pickup process with sample details. Nothing is sent to a shop and there’s no payment.</p></details>
+<details><summary>What’s in a tasting trio?</summary><p>Three mini cups, with any combination of the five flavors. You can pick the same flavor twice or even three times. Each trio is $12.</p><a class="line" href="#flight">Build a trio ↗</a></details>
+<details><summary>Where can I pick up my order?</summary><p>Choose counter pickup at either shop. The Fifth Avenue shop also has a drive-thru. Pick a New York time slot at checkout to preview the experience.</p></details>
+<details><summary>How do I change a flavor?</summary><p>Open your bag, choose Edit under the dessert and select a different flavor or serving style. For a trio, choose the mini cup you’d like to replace first.</p></details>
+<details><summary>Where can I see the ingredients?</summary><p>Select any flavor at the gelato counter to see its main ingredients. These fictional recipes are for demonstration only and don’t provide allergen or dietary guidance.</p><a class="line" href="#flavors">Explore flavors ↗</a></details>
+<details><summary>Are you hiring?</summary><p>Explore our sample roles and try the application flow. These positions are part of the concept.</p><button class="line jobs">Explore careers ↗</button></details>
+</div>
+</section>
+<footer><div class="wrap">
+<section id="locations" aria-label="Pickup locations">
+<div class="locationLabel"><h2>Pickup <em>locations</em></h2><small>New York · Demo only</small></div>
+<div class="shops" id="shops"></div>
+</section>
+<div class="foot"><a href="#top" aria-label="Velluto home"><img src="wordmark.svg" alt="Velluto"></a><nav aria-label="Footer"><a href="#flavors">Flavors</a><a href="#flight">Build a trio</a><a href="#story">Our story</a><a href="#faq">FAQ</a><a href="#locations">Locations</a><button class="jobs">Careers</button><button id="write">Contact</button></nav><a class="up glass" aria-label="Back to top" href="#top">↑</a></div>
+<div class="credits"><span>Fictional gelateria · Demo only</span><a href="https://thedavidmarco.com/" target="_blank" rel="noopener">Designed by David Marco Web Studio ↗</a></div>
+</div></footer>
+</div>
+</main>
+<div id="notice" hidden role="status"><span></span><button>View bag</button></div>
+<dialog aria-labelledby="drawerTitle"><div class="row drawerHead"><h2 id="drawerTitle"></h2><button id="close" class="glass" aria-label="Close">×</button></div><div id="panel"></div></dialog>
+<dialog id="flavorPicker" aria-labelledby="flavorTitle">
+<div class="drawerHead row"><div><small id="cupPosition"></small><h2 id="flavorTitle">Choose a flavor</h2></div><button id="cancelFlavor" aria-label="Cancel" class="glass">×</button></div>
+<div id="flavorOptions"></div></dialog>
+<script src="app.js"></script>
+</body></html>
